@@ -51,7 +51,7 @@ Responsive social media web application with user authentication, API integratio
 **Stack:** Angular · Tailwind · TypeScript · REST APIs
 
 <a href="https://github.com/hanaelnegery1/Social-Network-App">Repo</a> ·
-<a href="https://social-network-app.pages.dev/">Live Demo</a>
+<a href="https://hanaelnegery1.github.io/Social-Network-App/#/login">Live Demo</a>
 
 </td>
 
