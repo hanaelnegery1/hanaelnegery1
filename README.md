@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Hana Mohamed Elnegery 👋</h1>
-<h3 align="center">Frontend Developer | Angular
+<h3 align="center">Full-Stack Developer ME(ARV)N Track Trainee (ICC) @ITI
 </h3>
 
 <p align="center">
